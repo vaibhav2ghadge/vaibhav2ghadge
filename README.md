@@ -14,7 +14,7 @@ I’m a Software Engineer 2 at [Helpshift](https://www.helpshift.com/), where I 
 
 ### 💼 Professional Experience
 
-- **Software Engineer 2** at [Helpshift](https://www.helpshift.com/)
+- **Software Engineer 3** at [Helpshift](https://www.helpshift.com/)
   - Developing and maintaining high-performance applications.
   - Collaborating with cross-functional teams to deliver top-quality software.
 
