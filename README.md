@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Vaibhav Ghadge!
 
-I’m a Software Engineer 2 at [Helpshift](https://www.helpshift.com/), where I specialize in developing robust and scalable applications. I have a passion for coding, problem-solving, and learning new technologies.
+I’m a Software Engineer 3 at [Helpshift](https://www.helpshift.com/), where I specialize in developing robust and scalable applications. I have a passion for coding, problem-solving, and learning new technologies.
 
 ### 🌟 About Me
 
